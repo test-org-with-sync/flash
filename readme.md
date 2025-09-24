@@ -1,5 +1,5 @@
 # Easy Flash Messages for Your Laravel App
-
+CHANGED
 This composer package offers a Twitter Bootstrap optimized flash messaging setup for your Laravel applications.
 
 ## Installation
